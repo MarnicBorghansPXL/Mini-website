@@ -22,3 +22,4 @@ De kleuren (oranje, blauw en crème) zijn gebaseerd op mijn visitekaartje. De we
 - Eigen projectfoto's en projectbeschrijvingen.
 - Bedrijf, datum, foto's en reflectie van het werkveldbezoek.
 - Eventuele aanpassingen na de feedbackles.
+
